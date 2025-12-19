@@ -1,0 +1,29 @@
+{
+  "company_name": "AIChat",
+  "mission": "To build intelligent AI systems for enterprise productivity.",
+  "vision": "Empower teams with secure, agentic AI tools.",
+  "products": [
+    "AIChat",
+    "AI Automation Pipeline",
+    "Internal RAG Platform"
+  ],
+  "values": [
+    "Speed",
+    "Security",
+    "Ownership",
+    "Quality"
+  ],
+  "tech_stack": [
+    "FastAPI",
+    "LangChain",
+    "Redis",
+    "ChromaDB",
+    "PostgreSQL",
+    "Next.js",
+    "Docker"
+  ],
+  "contact": {
+    "email": "support@company.com",
+    "hq": "Dubai, UAE"
+  }
+}

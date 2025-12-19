@@ -1,0 +1,38 @@
+# FastAPI & Server
+fastapi==0.124.0
+uvicorn==0.38.0
+python-multipart==0.0.20
+httpx==0.28.1
+
+# Pydantic
+pydantic==2.12.5
+pydantic-settings==2.12.0
+
+# LangChain - Async LLM Framework
+langchain>=0.3.0,<1.0.0
+langchain-core>=0.3.0,<1.0.0
+langchain-openai>=0.3.0,<1.0.0
+langchain-anthropic>=0.3.0,<1.0.0
+langchain-community>=0.3.0,<1.0.0
+langchain-text-splitters>=0.3.0,<1.0.0
+langchain-chroma>=0.2.0,<1.0.0
+langchain-huggingface>=0.1.0,<1.0.0
+langchain-tavily>=0.1.0,<1.0.0
+
+# Vector Store & Embeddings
+chromadb==1.3.5
+sentence-transformers>=2.2.0
+
+# Database
+redis==7.1.0
+
+# Monitoring & Logging
+structlog==25.5.0
+prometheus-client==0.23.1
+prometheus-fastapi-instrumentator==7.1.0
+
+# Document Processing
+pypdf==5.6.0
+
+# Environment
+python-dotenv==1.2.1
